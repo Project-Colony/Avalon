@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/Project-Colony/Avalon/compare/v0.2.3...v0.2.4) (2026-12-18)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group across 1 directory with 47 updates ([#43](https://github.com/Project-Colony/Avalon/issues/43)) ([f3bf0d1](https://github.com/Project-Colony/Avalon/commit/f3bf0d1cd522076cb52ce4a5ee5d2c9b77128086))
+
 ## [0.2.3](https://github.com/Project-Colony/Avalon/compare/v0.2.2...v0.2.3) (2026-12-04)
 
 
