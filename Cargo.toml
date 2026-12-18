@@ -26,7 +26,7 @@ pulldown-cmark = "0.13.6"
 
 # Export formats
 # Without the default html feature: Avalon lays out the pages itself.
-printpdf = { version = "0.12.14", default-features = false }
+printpdf = { version = "0.13.1", default-features = false }
 docx-rs = "0.4.22"
 zip = "9.8.2"
 
