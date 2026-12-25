@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.5](https://github.com/Project-Colony/Avalon/compare/v0.2.4...v0.2.5) (2026-12-25)
+
+
+### Fixes
+
+* **deps:** bump printpdf from 0.12.14 to 0.13.2 ([#41](https://github.com/Project-Colony/Avalon/issues/41)) ([9a5a56c](https://github.com/Project-Colony/Avalon/commit/9a5a56c4f223715499f71bf8ce16766e6a4ef1f1))
+* **deps:** bump the cargo-minor group with 24 updates ([#47](https://github.com/Project-Colony/Avalon/issues/47)) ([e7b9dae](https://github.com/Project-Colony/Avalon/commit/e7b9dae5a73a4f5de3874c99d6c4b8e1cc99398c))
+
 ## [0.2.4](https://github.com/Project-Colony/Avalon/compare/v0.2.3...v0.2.4) (2026-12-18)
 
 
