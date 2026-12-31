@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.6](https://github.com/Project-Colony/Avalon/compare/v0.2.5...v0.2.6) (2026-12-31)
+
+
+### Fixes
+
+* **deps:** update the dependencies ([#50](https://github.com/Project-Colony/Avalon/issues/50)) ([f6e69ee](https://github.com/Project-Colony/Avalon/commit/f6e69ee5f2185f58d39dd3c7d9a28500d332716e))
+
 ## [0.2.5](https://github.com/Project-Colony/Avalon/compare/v0.2.4...v0.2.5) (2026-12-25)
 
 
