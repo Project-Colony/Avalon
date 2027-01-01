@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7](https://github.com/Project-Colony/Avalon/compare/v0.2.6...v0.2.7) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump zbus from 5.19.2 to 5.19.3 ([#57](https://github.com/Project-Colony/Avalon/issues/57)) ([db74f93](https://github.com/Project-Colony/Avalon/commit/db74f9328190359fc92a1c019ab1391cb3a333e2))
+
 ## [0.2.6](https://github.com/Project-Colony/Avalon/compare/v0.2.5...v0.2.6) (2026-12-31)
 
 
